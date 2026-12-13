@@ -1,2 +1,2 @@
 # Python-programming
-ps5 for free
+learning of python programmes and the journey to success begins from here
